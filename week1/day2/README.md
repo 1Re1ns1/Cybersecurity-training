@@ -1,20 +1,33 @@
 # Day 2 - HTTP (requests/responses), Cookies, Status Codes
 
-
-## Overview of HTTP
-**HTTP (HyperText Transfer Protocol)** is a protocol used to fetch resources as HTML documents, images, videos, and scripts.
-It`s the foundation of data exchange on the Web and follows a **client-server model**.
-
 ## Table of Contents
-1. [Introduction](#introduction)
+
+### HTTP (requests/responses)
+
+1. [Introduction HTTP](#introduction-http)
 2. [Components of HTTP-based system](#components-of-http-based-system)
 3. [Basic Aspects of HTTP](#basic-aspects-of-http)
 4. [What Can Be COntrolled by HTTP](#what-can-be-controlled-by-http)
 5. [HTTP Flow](#http-flow)
+6. [Links for resources](#links-for-resources)
+
+### Burp
+
+1. [Introduction Burp](#introduction-burp)
+2. [Core Tools in Burp Suite](#core-tools-in-burp-suite)
+3. [First Test( First Lab)](#first-test-first-lab-)
+
+### Cookies
+
+### Status Codes (1xx, 2xx, ... 5xx)
 
 ---
 
-## Introduction
+## Overview of HTTP
+**HTTP (HyperText Transfer Protocol)** is a protocol udes to fetch resources as HTML documents, images, videos and scripts.
+It`s the foundation of data exchange on the Web and follows a **client-server model**.
+
+## Introduction HTTP
 
 - **Layer:** Aplication layer protocol
 - **Transport:** Usually TCP or TLS-encrypted TCP
@@ -83,4 +96,81 @@ It`s the foundation of data exchange on the Web and follows a **client-server mo
 	GET / HTTP/1.1
 	Host: hostname.org
 	Accept-Language: en
+
+---
+
+## Links for Resources
+
+1. [MDN - Overview of HTTP (requests & responses)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview)
+
+
+## Overview of Burp
+
+---
+
+## Introdution Burp
+
+**Burp Suite** is a powerful toolkit for web application security testing, developed by PortSwingger. It`s widely used by ethical hackers, penetration tester, and bug bounty hunters.
+
+---
+
+## Core Tools in Burp Suite
+
+| Tools | Description |
+|-------|-------------|
+| **Proxy** | Itercepts and modifies HTTP/S traffic between browser and server. |
+| **Spider** | Crawls websites to discover endpoints and map the application. |
+| **Intruder** | Sends payloads to test for weaknesses. |
+| **Decoder** | Encoder/decodes date (e.g. Base64, URL encoding). |
+
+---
+
+## First Test ( First Lab )
+
+Below i descibe all the stages of my work and learning process with Burp Suite
+
+---
+
+### Getting Started
+
+1. I reqistered on the [PortSwigger](https://portswigger.com) website.
+2. After studing the documentation, i began my first practical lab.
+	- (Link to the lab and my profile will be added in the "Links" section below)
+3. Once i understood the interface and how Burp Suite works, I proceeded with the lab assignment.
+
+---
+
+### Lab Execution Steps
+
+1. Logged into my account using a test browser and opened the lab link.
+2. Launched the lab.
+3. After meeting the lab requirements, I logged into the fake website and received $100 for shopping.
+4. Selected the most expensive item priced over $1,000.
+5. Used Burp Suite to inspect the POST responses.
+6. Foud that the item price was passed in the request and changed it to $0.01.
+7. Forwarded the modified request using Forward.
+8. Stopped Burp interception.
+9. Refreshed the page and confirmed the item was added to the cart for one cent.
+10. Lab seccessfully completed!
+
+---
+
+### Summary
+
+Thanks to this first lab, I learned:
+- How to work with Burp Suite labs.
+- Basic mechanics of Burp Suite.
+- How to inspect and manipulate HTTP requests.
+- The foundation of web application security testing.
+
+---
+
+### Links
+
+- [PortSwigger Labs](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-excessive-trust-in-client-side-controls)
+- [PortSwigger Profile](https://portswigger.net/web-security/dashboard) 
+
+---
+
+## Cookies
 
