@@ -19,6 +19,9 @@
 
 ### Cookies
 
+1. [DOM-Based Cookie Manipulation](#dom-based-cookie-manipulation)
+2. [Impact](#impact)
+
 ### Status Codes (1xx, 2xx, ... 5xx)
 
 ---
@@ -173,4 +176,29 @@ Thanks to this first lab, I learned:
 ---
 
 ## Cookies
+
+### DOM-Bades Cookie Manipulation 
+
+**Definition** Occurs when attacker-controlled data is written into cookies via JavaScript, turnin normally safe data into a security risk.
+
+### Example:
+
+	```Javascript
+	document.cookie = 'cookieName=' + location.hash.slice(1);
+
+- This allows attackers to set arbitary cookie values via crafted URLs.
+
+---
+
+### Impact 
+
+- Can alter website behavior (e.g., swithing modes).
+- Enables session fixation attacks by setting known session tokens.
+- May affect other sites under the same domain.
+
+---
+
+### Link for documentation
+
+- [PortSwigger Cookie-Manipilation](https://portswigger.net/web-security/daom-based/cookie-manipulation)
 
